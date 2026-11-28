@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.app-container {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* ---------- Landing page ---------- */
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.5s ease;
+}
+
+.landing-page.fade-out {
+  display: none;
+}
+
+/* Background image for the Paradise Nursery landing page */
+.background-image {
+  position: fixed;
+  inset: 0;
+  background-image: url('https://images.pexels.com/photos/1072179/pexels-photo-1072179.jpeg?auto=compress&cs=tinysrgb&w=1920');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(0.55);
+  z-index: -1;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 40px;
+  width: 90%;
+  max-width: 1300px;
+  padding: 40px 0;
+  color: white;
+}
+
+.landing_content {
+  flex: 1;
+  text-align: center;
+}
+
+.landing_content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.landing_content p {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background-color: #4caf50;
+  margin: 15px auto;
+}
+
+.get-started-button {
+  padding: 14px 36px;
+  font-size: 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.get-started-button:hover {
+  background-color: #388e3c;
+}
+
+/* ---------- About Us ---------- */
+.aboutus_container {
+  flex: 1;
+}
+
+.about-us-container {
+  background-color: rgba(0, 0, 0, 0.45);
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.about-us-description {
+  font-size: 22px;
+  font-weight: bold;
+  color: #8bc34a;
+  margin-bottom: 15px;
+}
+
+.about-us-content {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+/* ---------- Product list wrapper ---------- */
+.product-list-container {
+  display: none;
+}
+
+.product-list-container.visible {
+  display: block;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+@media (max-width: 900px) {
+  .content {
+    flex-direction: column;
+  }
+}
